@@ -1,0 +1,9 @@
+"use client"
+import { object_documentTypes } from "@/constants/object/object_documentTypes";
+import { F_securityPolicyDocs } from "aq-fe-framework/modules-features";
+
+export default function Page() {
+    return (
+        <F_securityPolicyDocs SecurityTypeId={object_documentTypes.Security} />
+    )
+}
